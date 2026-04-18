@@ -680,7 +680,7 @@ function Agent({
                 </div>
               </div>
               <div className="bg-white/10 backdrop-blur-md text-foreground/90 border border-white/10 px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider">
-                ZenAI
+                espadas
               </div>
             </div>
 

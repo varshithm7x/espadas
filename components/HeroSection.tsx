@@ -38,7 +38,7 @@ const HeroSection = () => {
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#FACC15] opacity-50"></span>
             <span className="relative inline-flex rounded-full h-2 w-2 bg-[#FACC15]"></span>
           </span>
-          <span className="text-[13px] font-medium text-[#EAEAF0]">ZenAI 2.0 is Live</span>
+          <span className="text-[13px] font-medium text-[#EAEAF0]">espadas 2.0 is Live</span>
         </div>
 
         {/* Headline */}
@@ -52,7 +52,7 @@ const HeroSection = () => {
 
         {/* Subtitle */}
         <p className="text-lg md:text-xl text-[#9CA3AF] max-w-2xl font-normal leading-relaxed">
-          ZenAI acts as your high-fidelity mock interviewer. Seamlessly transition from conversational AI to advanced algorithmic environments with real-time feedback.
+          espadas acts as your high-fidelity mock interviewer. Seamlessly transition from conversational AI to advanced algorithmic environments with real-time feedback.
         </p>
 
         {/* CTAs */}

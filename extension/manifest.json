@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "ZenAI Job Fit Analyzer",
-  "description": "Detect job listings and analyze resume fit instantly with ZenAI.",
+  "name": "espadas Job Fit Analyzer",
+  "description": "Detect job listings and analyze resume fit instantly with espadas.",
   "version": "1.0.0",
   "permissions": ["activeTab", "scripting", "storage"],
   "host_permissions": [
@@ -32,7 +32,7 @@
     }
   ],
   "action": {
-    "default_title": "ZenAI",
+    "default_title": "espadas",
     "default_popup": "popup.html"
   }
 }

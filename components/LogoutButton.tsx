@@ -21,7 +21,7 @@ export default function LogoutButton() {
 
       window.postMessage(
         {
-          type: "ZENAI_EXTENSION_CLEAR_TOKEN",
+          type: "espadas_EXTENSION_CLEAR_TOKEN",
         },
         window.location.origin
       );

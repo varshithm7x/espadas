@@ -1,4 +1,4 @@
-.zenai-fit-btn {
+.espadas-fit-btn {
   position: fixed;
   right: 20px;
   bottom: 20px;
@@ -17,17 +17,17 @@
   transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
 }
 
-.zenai-fit-btn:hover {
+.espadas-fit-btn:hover {
   transform: translateY(-2px) scale(1.02);
   box-shadow: 0 14px 28px rgba(10, 130, 90, 0.32), 0 4px 10px rgba(0, 0, 0, 0.2);
   filter: saturate(1.05);
 }
 
-.zenai-fit-btn:active {
+.espadas-fit-btn:active {
   transform: translateY(0) scale(0.99);
 }
 
-.zenai-popup-body {
+.espadas-popup-body {
   width: 320px;
   margin: 0;
   padding: 14px;
@@ -36,7 +36,7 @@
   color: #0f172a;
 }
 
-.zenai-popup-card {
+.espadas-popup-card {
   border: 1px solid rgba(15, 23, 42, 0.08);
   border-radius: 16px;
   background: rgba(255, 255, 255, 0.9);
@@ -44,31 +44,31 @@
   padding: 14px;
 }
 
-.zenai-popup-title {
+.espadas-popup-title {
   margin: 0;
   font-size: 18px;
   font-weight: 800;
 }
 
-.zenai-popup-subtitle {
+.espadas-popup-subtitle {
   margin: 4px 0 12px;
   font-size: 12px;
   color: #475569;
 }
 
-.zenai-status-row {
+.espadas-status-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
   margin-bottom: 12px;
 }
 
-.zenai-status-label {
+.espadas-status-label {
   font-size: 12px;
   color: #334155;
 }
 
-.zenai-toggle {
+.espadas-toggle {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -76,14 +76,14 @@
   user-select: none;
 }
 
-.zenai-toggle input {
+.espadas-toggle input {
   position: absolute;
   opacity: 0;
   width: 0;
   height: 0;
 }
 
-.zenai-toggle-track {
+.espadas-toggle-track {
   position: relative;
   width: 36px;
   height: 20px;
@@ -92,7 +92,7 @@
   transition: background 0.2s ease;
 }
 
-.zenai-toggle-track::after {
+.espadas-toggle-track::after {
   content: "";
   position: absolute;
   top: 2px;
@@ -105,22 +105,22 @@
   transition: transform 0.2s ease;
 }
 
-.zenai-toggle input:checked + .zenai-toggle-track {
+.espadas-toggle input:checked + .espadas-toggle-track {
   background: #16a34a;
 }
 
-.zenai-toggle input:checked + .zenai-toggle-track::after {
+.espadas-toggle input:checked + .espadas-toggle-track::after {
   transform: translateX(16px);
 }
 
-.zenai-toggle-text {
+.espadas-toggle-text {
   font-size: 12px;
   font-weight: 700;
   color: #334155;
   min-width: 20px;
 }
 
-.zenai-status-badge {
+.espadas-status-badge {
   font-size: 11px;
   border-radius: 999px;
   padding: 4px 10px;
@@ -129,24 +129,24 @@
   color: #334155;
 }
 
-.zenai-status-badge.is-online {
+.espadas-status-badge.is-online {
   background: #dcfce7;
   color: #166534;
 }
 
-.zenai-status-badge.is-offline {
+.espadas-status-badge.is-offline {
   background: #fee2e2;
   color: #991b1b;
 }
 
-.zenai-input-label {
+.espadas-input-label {
   font-size: 12px;
   color: #334155;
   display: block;
   margin-bottom: 6px;
 }
 
-.zenai-input {
+.espadas-input {
   width: 100%;
   box-sizing: border-box;
   border: 1px solid #cbd5e1;
@@ -158,19 +158,19 @@
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.zenai-input:focus {
+.espadas-input:focus {
   border-color: #16a34a;
   box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.16);
 }
 
-.zenai-btn-grid {
+.espadas-btn-grid {
   margin-top: 10px;
   display: grid;
   gap: 8px;
   grid-template-columns: 1fr auto;
 }
 
-.zenai-popup-btn {
+.espadas-popup-btn {
   border: 1px solid transparent;
   border-radius: 10px;
   padding: 10px 12px;
@@ -180,46 +180,46 @@
   transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.2s ease;
 }
 
-.zenai-popup-btn:hover {
+.espadas-popup-btn:hover {
   transform: translateY(-1px);
 }
 
-.zenai-popup-btn.primary {
+.espadas-popup-btn.primary {
   background: linear-gradient(135deg, #0f9f6e, #16a34a);
   color: #ffffff;
   box-shadow: 0 8px 18px rgba(10, 130, 90, 0.25);
 }
 
-.zenai-popup-btn.subtle {
+.espadas-popup-btn.subtle {
   background: #f1f5f9;
   border-color: #cbd5e1;
   color: #0f172a;
 }
 
-.zenai-popup-btn.full {
+.espadas-popup-btn.full {
   margin-top: 10px;
   width: 100%;
   background: #0f172a;
   color: #ffffff;
 }
 
-.zenai-message {
+.espadas-message {
   min-height: 18px;
   margin: 10px 0 0;
   font-size: 12px;
   color: #334155;
 }
 
-.zenai-message.ok {
+.espadas-message.ok {
   color: #166534;
 }
 
-.zenai-message.warn {
+.espadas-message.warn {
   color: #92400e;
 }
 
 @media (max-width: 768px) {
-  .zenai-fit-btn {
+  .espadas-fit-btn {
     right: 14px;
     bottom: 14px;
     padding: 11px 16px;

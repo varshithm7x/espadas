@@ -382,7 +382,7 @@ export default function FeedbackDisplay({ interviewId, callId, userId, callData 
       {!userFeedbackSubmitted && (
         <Card className="glass-card overflow-hidden border-white/10 mt-12 bg-white/5">
           <CardHeader className="px-8 pt-8 pb-4">
-            <CardTitle className="text-foreground tracking-tight font-medium text-xl">Help us refine the ZenAI experience</CardTitle>
+            <CardTitle className="text-foreground tracking-tight font-medium text-xl">Help us refine the espadas experience</CardTitle>
           </CardHeader>
           <CardContent className="px-8 pb-8 space-y-8">
             <div className="flex flex-col md:flex-row gap-8">

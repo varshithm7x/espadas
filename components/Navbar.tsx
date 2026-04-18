@@ -36,7 +36,7 @@ const Navbar = () => {
             <div className="relative h-10 w-10 overflow-hidden rounded-xl bg-white/5 border border-white/10 flex items-center justify-center shadow-inner">
               <Swords className="w-5 h-5 text-primary" />
             </div>
-            <span className="text-foreground tracking-wide font-semibold text-2xl">ZenAI</span>
+            <span className="text-foreground tracking-wide font-semibold text-2xl">espadas</span>
           </Link>
           
           {/* Desktop Navigation */}

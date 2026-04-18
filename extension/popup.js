@@ -1,4 +1,4 @@
-const APP_BASE_URL = "https://zen-ai-wvo2-git-main-anantsinghtanwar-uxs-projects.vercel.app";
+const APP_BASE_URL = "https://espadas-wvo2-git-main-anantsinghtanwar-uxs-projects.vercel.app";
 const DASHBOARD_URL = `${APP_BASE_URL}/`;
 const STORAGE_KEY = "authToken";
 const EXTENSION_ENABLED_KEY = "extensionEnabled";
@@ -33,7 +33,7 @@ const setStorage = (key, value) =>
 
 const setMessage = (text, type = "") => {
   els.messageText.textContent = text;
-  els.messageText.className = `zenai-message ${type}`.trim();
+  els.messageText.className = `espadas-message ${type}`.trim();
 };
 
 const setStatus = (isLoggedIn) => {

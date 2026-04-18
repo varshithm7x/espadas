@@ -4,7 +4,7 @@ import { jobService } from "./job.service";
 import { applicantService } from "./applicant.service";
 import { GoogleGenerativeAI } from "@google/generative-ai";
 
-const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "https://zen-ai-zeta.vercel.app";
+const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "https://espadas-zeta.vercel.app";
 
 class ScreeningService {
   private readonly SCREENINGS = "screenings";
@@ -90,7 +90,7 @@ class ScreeningService {
 
         // Log the invite link (email integration deferred post-hackathon)
         console.log(
-          `[ZenAI Screening] Invite for ${applicant.name} (${applicant.email}): ${inviteLink}`
+          `[espadas Screening] Invite for ${applicant.name} (${applicant.email}): ${inviteLink}`
         );
 
         assigned++;

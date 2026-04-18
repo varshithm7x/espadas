@@ -9,10 +9,10 @@ import { Toaster } from "sonner";
 
 export const metadata: Metadata = {
   title: {
-    default: "ZenAI",
-    template: "%s | ZenAI",
+    default: "espadas",
+    template: "%s | espadas",
   },
-  description: "ZenAI - Your Personal AI Powered Mock Interviewer",
+  description: "espadas - Your Personal AI Powered Mock Interviewer",
 };
 
 export default function RootLayout({

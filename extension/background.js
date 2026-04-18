@@ -1,4 +1,4 @@
-const APP_BASE_URL = "https://zen-ai-wvo2-git-main-anantsinghtanwar-uxs-projects.vercel.app";
+const APP_BASE_URL = "https://espadas-wvo2-git-main-anantsinghtanwar-uxs-projects.vercel.app";
 
 const LOGIN_URL = `${APP_BASE_URL}/sign-in`;
 const ANALYZE_URL = `${APP_BASE_URL}/analyze`;
@@ -12,7 +12,7 @@ const STORAGE_KEYS = {
 };
 
 const log = (...args) => {
-  console.log("[ZenAI Background]", ...args);
+  console.log("[espadas Background]", ...args);
 };
 
 const getFromStorage = (keys) =>

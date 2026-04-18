@@ -77,7 +77,7 @@ function AuthForm({ type }: { type: FormType }) {
 
     window.postMessage(
       {
-        type: "ZENAI_EXTENSION_SYNC_TOKEN",
+        type: "espadas_EXTENSION_SYNC_TOKEN",
         token,
       },
       window.location.origin
@@ -198,7 +198,7 @@ function AuthForm({ type }: { type: FormType }) {
                 <div className="p-2 rounded-3xl border border-none bg-[#f5f5f7]  flex items-center justify-center shadow-neo-sm">
                   <Swords className="w-8 h-8 text-primary" />
                 </div>
-                <h1 className="text-4xl font-black text-black uppercase tracking-tight">ZENAI</h1>
+                <h1 className="text-4xl font-black text-black uppercase tracking-tight">espadas</h1>
             </div>
             <h2 className="text-lg font-bold text-black">Practice Job Interviews with AI</h2>
         </div>

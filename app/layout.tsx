@@ -14,7 +14,7 @@ const urbanist = Urbanist({
 });
 
 export const metadata: Metadata = {
-  title: "ZenAI",
+  title: "espadas",
   description: "Your Personal AI Powered Mock Interviewer",
 };
 

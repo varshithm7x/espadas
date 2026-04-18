@@ -4,7 +4,7 @@ import { getApplication, updateApplicationStatus } from "@/services/recruiter/ex
 import { db } from "@/services/firebase/admin";
 import { GoogleGenerativeAI } from "@google/generative-ai";
 
-const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "https://zen-ai-zeta.vercel.app";
+const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "https://espadas-zeta.vercel.app";
 
 async function generateQuestions(roleTitle: string, roleCategory: string): Promise<string[]> {
   const apiKey = process.env.GOOGLE_AI_API_KEY;
@@ -109,7 +109,7 @@ export async function POST(request: NextRequest) {
         assigned++;
         results.push({ id: appId, inviteLink });
 
-        console.log(`[ZenAI] Interview assigned: ${app.candidateName} → ${inviteLink}`);
+        console.log(`[espadas] Interview assigned: ${app.candidateName} → ${inviteLink}`);
       } catch (err) {
         failed++;
         results.push({ id: appId, error: (err as Error).message });

@@ -1,7 +1,7 @@
-const ZENAI = {
-  buttonId: "zenai-check-fit-button",
-  mountedAttr: "data-zenai-mounted",
-  logPrefix: "[ZenAI Content]",
+const espadas = {
+  buttonId: "espadas-check-fit-button",
+  mountedAttr: "data-espadas-mounted",
+  logPrefix: "[espadas Content]",
   storageKeys: {
     extensionEnabled: "extensionEnabled"
   }
@@ -14,13 +14,13 @@ const JOBYT_JOB_URL_REGEX = /^\/jobs\/([a-z0-9-]{8,})$/i;
 const TRUSTED_AUTH_SYNC_HOSTS = new Set([
   "localhost",
   "127.0.0.1",
-  "zen-ai-wvo2-git-main-anantsinghtanwar-uxs-projects.vercel.app"
+  "espadas-wvo2-git-main-anantsinghtanwar-uxs-projects.vercel.app"
 ]);
 
 const SKIP_JOB_INJECTION_HOSTS = new Set([
   "localhost",
   "127.0.0.1",
-  "zen-ai-wvo2-git-main-anantsinghtanwar-uxs-projects.vercel.app"
+  "espadas-wvo2-git-main-anantsinghtanwar-uxs-projects.vercel.app"
 ]);
 
 const SELECTORS = {
@@ -73,7 +73,7 @@ const SELECTORS = {
 };
 
 const log = (...args) => {
-  console.log(ZENAI.logPrefix, ...args);
+  console.log(espadas.logPrefix, ...args);
 };
 
 const isTrustedAuthSyncHost = () => {
@@ -92,7 +92,7 @@ const getStorageValue = (key) =>
   });
 
 const loadExtensionEnabled = async () => {
-  const stored = await getStorageValue(ZENAI.storageKeys.extensionEnabled);
+  const stored = await getStorageValue(espadas.storageKeys.extensionEnabled);
   extensionEnabled = stored === undefined ? true : Boolean(stored);
   return extensionEnabled;
 };
@@ -479,7 +479,7 @@ const sendJobForAnalysis = () => {
 
   try {
     if (!chrome.runtime?.id) {
-      alert("ZenAI Extension was updated. Please refresh this page to use this feature.");
+      alert("espadas Extension was updated. Please refresh this page to use this feature.");
       return;
     }
 
@@ -498,7 +498,7 @@ const sendJobForAnalysis = () => {
     );
   } catch (error) {
     if (error.message && error.message.includes("Extension context invalidated")) {
-      alert("ZenAI Extension context was invalidated. Please refresh the page and try again.");
+      alert("espadas Extension context was invalidated. Please refresh the page and try again.");
     } else {
       log("Error sending message:", error);
     }
@@ -531,7 +531,7 @@ const setupWebAppAuthBridge = () => {
       return;
     }
 
-    if (event.data.type === "ZENAI_EXTENSION_SYNC_TOKEN") {
+    if (event.data.type === "espadas_EXTENSION_SYNC_TOKEN") {
       const token = sanitizeText(String(event.data.token || ""), 4000);
       if (!token) {
         return;
@@ -540,7 +540,7 @@ const setupWebAppAuthBridge = () => {
       syncAuthTokenToExtension(token);
     }
 
-    if (event.data.type === "ZENAI_EXTENSION_CLEAR_TOKEN") {
+    if (event.data.type === "espadas_EXTENSION_CLEAR_TOKEN") {
       log("Received token clear event from web app");
       syncAuthTokenToExtension("");
     }
@@ -549,8 +549,8 @@ const setupWebAppAuthBridge = () => {
 
 const createButton = () => {
   const button = document.createElement("button");
-  button.id = ZENAI.buttonId;
-  button.className = "zenai-fit-btn";
+  button.id = espadas.buttonId;
+  button.className = "espadas-fit-btn";
   button.type = "button";
   const label = isJobytJobPage() ? "Z-Score" : "Check My Fit";
   button.setAttribute("aria-label", label);
@@ -566,7 +566,7 @@ const createButton = () => {
 };
 
 const mountButton = () => {
-  if (document.documentElement.getAttribute(ZENAI.mountedAttr) === "true") {
+  if (document.documentElement.getAttribute(espadas.mountedAttr) === "true") {
     return;
   }
 
@@ -575,25 +575,25 @@ const mountButton = () => {
     return;
   }
 
-  const existing = document.getElementById(ZENAI.buttonId);
+  const existing = document.getElementById(espadas.buttonId);
   if (existing) {
-    document.documentElement.setAttribute(ZENAI.mountedAttr, "true");
+    document.documentElement.setAttribute(espadas.mountedAttr, "true");
     return;
   }
 
   const button = createButton();
   document.body.appendChild(button);
-  document.documentElement.setAttribute(ZENAI.mountedAttr, "true");
+  document.documentElement.setAttribute(espadas.mountedAttr, "true");
   log("Button injected");
 };
 
 const unmountButton = () => {
-  const existing = document.getElementById(ZENAI.buttonId);
+  const existing = document.getElementById(espadas.buttonId);
   if (existing) {
     existing.remove();
     log("Button removed");
   }
-  document.documentElement.removeAttribute(ZENAI.mountedAttr);
+  document.documentElement.removeAttribute(espadas.mountedAttr);
 };
 
 const checkAndRender = () => {
@@ -636,7 +636,7 @@ const observeExtensionEnabledSetting = () => {
       return;
     }
 
-    const changed = changes[ZENAI.storageKeys.extensionEnabled];
+    const changed = changes[espadas.storageKeys.extensionEnabled];
     if (!changed) {
       return;
     }

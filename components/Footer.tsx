@@ -20,7 +20,7 @@ const Footer = () => {
               <div className="relative h-10 w-10 overflow-hidden rounded-xl bg-white/5 border border-white/10 shrink-0 flex items-center justify-center shadow-inner">
                 <Swords className="w-5 h-5 text-primary" />
               </div>
-              <span className="text-xl font-semibold tracking-wide text-foreground">ZenAI</span>
+              <span className="text-xl font-semibold tracking-wide text-foreground">espadas</span>
             </div>
             <p className="text-muted-foreground font-light leading-relaxed text-sm">
               Elevate your tech career with AI-powered mock interviews and deeply analytical preparation environments.
@@ -87,7 +87,7 @@ const Footer = () => {
         
         {/* Copyright */}
         <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-muted-foreground text-xs font-light">© {new Date().getFullYear()} ZenAI. All rights reserved.</p>
+          <p className="text-muted-foreground text-xs font-light">© {new Date().getFullYear()} espadas. All rights reserved.</p>
           <div className="flex gap-6">
             <a href="#" className="text-muted-foreground hover:text-white text-xs font-light transition-colors">Privacy</a>
             <a href="#" className="text-muted-foreground hover:text-white text-xs font-light transition-colors">Terms</a>
